@@ -1,0 +1,13 @@
+node_modules/
+.DS_Store
+*.log
+.env
+*.local
+*.bak
+
+# game-forge: коммитим только журнал прогонов
+**/.forge/*
+!**/.forge/JOURNAL.md
+
+# Vite build output (web/)
+dist/
